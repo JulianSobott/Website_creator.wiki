@@ -18,4 +18,24 @@ Sometimes it is useful to split an HTML or js code into multiple files. For exam
 ### Templates
 Templates are an easy way to predefine common structures. So if you want to create a folder structure with optionally some predefined files, you can add a template. Every time you want to create this structure you can call this template. Predefined templates can also contain placeholders which are replaced on creation. To read more about this, visit the [[Templates]] page.
 
+### Executable code in HTML
+> This feature is in the development process and is only available in the _EXE_html_ branch!
+
+It is possible to add executable code inside your html file. This code will be executed either on release or when you parse data to html. Currently it is mainly for loops. Execution means, processing the statements and parse them into html.<br>
+Example:<br>
+html file:<br>
+`<ul>`<br>
+`  for i, child in {children}{`<br>
+`    <li {i}>{child}</li>`<br>
+`  }`<br>
+`</ul>`<br>
+Replaceables: `{"children": ["Maik", "Anna"]}`<br>
+Compiles to html file:<br>
+`<ul>`<br>
+`<li 0>Maik</li>`<br>
+`<li 1>Anna</li>`<br>
+`</ul>`<br>
+
+To read more about this visit the [[Executable code in HTML]] page.
+
 
