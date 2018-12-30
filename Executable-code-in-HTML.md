@@ -16,7 +16,7 @@ Executable code in HTML is currently usefull for creating html objects based on 
     * This statement is written to the new file
     * Can contain replace variables (e.g. {name})
     * e.g. `<p {i}>{name}</p>` (Could be body of prior for in loop)
-    * [Examples](#Examples:)
+    * [Examples](#examples)
 
 ***
 
